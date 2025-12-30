@@ -5,7 +5,7 @@ Class: Open Source Paladin
 Level: 1
 
 [STATS]
-Health: 70
+Health: 100
 Stamina: 80
 Experience: 0
 
